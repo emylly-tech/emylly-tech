@@ -29,7 +29,7 @@
 
 💜 I enjoy turning ideas into real projects, solving problems with code, and constantly learning new technologies.
 
-🌸 My goal is to grow as a Software Developer, building projects that combine technology, creativity, and Artificial Intelligence.
+🌸 My goal is to grow as a Software Dev, building projects that combine technology, creativity, and Artificial Intelligence.
 
 ---
 
