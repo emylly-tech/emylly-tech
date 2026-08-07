@@ -72,7 +72,6 @@
 | 🌐 Web Development | HTML • CSS • JavaScript |
 | 🗄️ Databases | SQL • Data Modeling |
 | 🧩 Software Development | Git • GitHub • Agile |
-| 🗺️ Web Maps | Leaflet • OpenStreetMap |
 
 </div>
 
