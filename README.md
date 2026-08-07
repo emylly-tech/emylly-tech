@@ -4,7 +4,7 @@
 
 <div align="center">
 
-# 💜 Hello,  Chrislley Emylly! 🎀
+# 💜 Hello, I'm Chrislley Emylly! 🎀
 
 <!-- Subtítulo Dinâmico Centralizado -->
   <a href="https://git.io/typing-svg">
@@ -101,7 +101,7 @@
 
 ### 💜 Let's Connect
 
-<a href="https://github.com/SEU_USUARIO"> <img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/> </a>
+<a href="https://github.com/emylly-tech"> <img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/> </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/chrislley-vilela-41b06a353"> <img src="https://img.shields.io/badge/LinkedIn-C71585?style=for-the-badge&logo=linkedin&logoColor=white"/> </a>
 
